@@ -1,4 +1,3 @@
-# Introduction to UI
 
 ## Table of contents
 <!--ts-->
