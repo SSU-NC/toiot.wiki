@@ -1,5 +1,3 @@
-# Introduction to Platform Server
-
 ## Table of contents
 <!--ts-->
   - [Registration](#Registration)
