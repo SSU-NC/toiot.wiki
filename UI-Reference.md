@@ -210,7 +210,8 @@ Used Component : `src/KibanaVisulize.tsx`
 ### 5.2. Dashboard
 
 User can make dashboard.  
-![dashboard_tab](./img/dashboard_tab.png)
+![dashboard_tab](https://user-images.githubusercontent.com/59961690/93012558-6a1b3680-f5dc-11ea-9489-6ffbc6577acf.png)
+
 
 Used Component : `src/KibanaDashboard.tsx`
 
