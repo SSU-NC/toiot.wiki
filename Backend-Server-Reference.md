@@ -8,10 +8,10 @@
 # Registration
 Manage sensor registration and deletion
 
-## Structure
+### Structure
 The sensors are divided into three concepts and managed
 
-### Sensor
+#### Sensor
 A sensor used for measurement
 ```go
 type Sensor struct {
@@ -22,7 +22,7 @@ type Sensor struct {
 }
 ```
 
-### Node
+#### Node
 A board installed in a specific place to form a sensor network
 ```go
 type Node struct {
@@ -36,7 +36,7 @@ type Node struct {
 }
 ```
 
-### Sink
+#### Sink
 A board that router, sink of sensor network
 ```go
 type Sink struct {
@@ -45,11 +45,11 @@ type Sink struct {
 }
 ```
 
-## UUID
+### UUID
 Unique number assigned to each sensor and node. uuid is used for sensor data collection, data enrichment.
 - [https://github.com/rs/xid]
 
-## Restful API
+### Restful API
 |Method|Path|Return/Request|
 |---|------|------|
 |GET|/sink|list sinks|
@@ -68,7 +68,7 @@ Unique number assigned to each sensor and node. uuid is used for sensor data col
 # Logic
 Manage sensor data pipeline, event processing for sensor data
 
-## Structure
+### Structure
 ```go
 type Ring struct {
 	SensorUUID string
@@ -80,7 +80,7 @@ type Ring struct {
 }
 ```
 
-## Restful API
+### Restful API
 |Method|Path|Explain|
 |---|------|------|
 |GET|/logiccore|list logics|
@@ -91,7 +91,7 @@ type Ring struct {
 # Health Check
 Manage sensor status
 
-## Structure
+### Structure
 ```go
 type States struct {
     Timestamp string
@@ -102,7 +102,7 @@ type States struct {
 }
 ```
 
-## Status
+### Status
 1. Red
 - When not running for "count * tick-interval" time
 2. Yellow
@@ -110,7 +110,7 @@ type States struct {
 3. Green
 - When it works well for "count * tick-interval" time
 
-## Restful API
+### Restful API
 |Method|Path|Explain|
 |---|------|------|
 |GET|/health-check|websocket connect for state data|
