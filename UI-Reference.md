@@ -96,8 +96,7 @@ For example...
   3.  Did user select more than a sensor?
   4.  Did user select the sink?
 
-### NodeTable.tsx 
-Major Components : `src/ManagementComponents/Pagination.tsx`  
+### NodeTable.tsx   
 
 There are two options user can see the table. If user click `All` option and default, user can see the node table per sink.  
 User can see nodes' informations.  
