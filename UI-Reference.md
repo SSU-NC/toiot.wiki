@@ -218,7 +218,7 @@ Each element is considered as card at this page.
 
 For example...  
 
-![show_logic_ex](https://user-images.githubusercontent.com/59961690/93312140-d054c300-f841-11ea-9054-878ccc3db9a4.png)
+![register_logic_ex](https://user-images.githubusercontent.com/59961690/93313838-f4190880-f843-11ea-89b2-102627226578.png)  
 
 - logic name
 - sensor : A logic should be registered with a sensor.
