@@ -138,12 +138,12 @@ User can check nodes' health by color immediatly. Each color represent state of 
 
 Major Components : `src/Managementcomponents/SinkManagement.tsx`, `src/Managementcomponents/Register/RegisterSink.tsx`, `src/Managementcomponents/Table/SinkTable`
 
-### 3.1. SinkManagement.tsx
+### 3.1. `SinkManagement.tsx`
 
 This component manage sink tab.
 Used components : `src/Managementcomponents/Register/RegisterSink.tsx`, `src/Managementcomponents/Table/SinkTable`
 
-### 3.2. RegisterSink.tsx
+### 3.2. `RegisterSink.tsx`
 
 User can register sink by using this component.  
 When user click `register sink` button, a modal will show up.  
@@ -161,7 +161,7 @@ For example...
   2.  Did user select the topic?
   3.  Did user enter valid ip:port?
 
-### 3.3. SinkTable.tsx 
+### 3.3. `SinkTable.tsx`
 
 User can see sinks' informations.  
 User can delete sinks by click wastebasket img.  
@@ -205,11 +205,11 @@ Components of this are placed in `src/LogicCoreComponents` DIR.
 
 Major Components : `src/LogicCoreComponents/LogicCoreManagement.tsx`, `src/LogicCoreComponents/RegisterLogic.tsx`, `src/LogicCoreComponents/LogicTable.tsx`
 
-### 1.1. LogicCoreManagement.tsx
+### 1.1. `LogicCoreManagement.tsx`
 
 This component manage Logic Core.
 
-### 1.2. RegisterLogic.tsx
+### 1.2. `RegisterLogic.tsx`
 
 User can register logic by using this component.  
 When user click `register logic` button, a page will show up.  
@@ -235,7 +235,7 @@ For example...
 
 Used Components : `InputActionCard.tsx`, `InputGroupCard.tsx`, `InputSensorCard.tsx`, `InputTimeCard.tsx`, `InputValueCard.tsx` in `/src/LogicCoreComponents/InputCards` DIR  
 
-### 1.3. LogicTable.tsx
+### 1.3. `LogicTable.tsx`
 
 User can see logic core here.  
 User can delete logics by click wastebasket img.  
