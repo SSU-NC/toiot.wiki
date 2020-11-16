@@ -1,6 +1,7 @@
 ## Table of contents
 <!--ts-->
   - [Stream Processing](#Stream-Processing)
+  - [Logic](#Logic)
   - [Microservice](#Microservice)
 <!--te-->
 
@@ -41,6 +42,37 @@
   "timestamp": date
 }
 ```
+
+# Logic
+## Filter
+#### Value
+```
+{
+  "value": string,
+  "range": [
+    {"min": float64, "max": float64},
+    ...
+  ]
+}
+```
+#### Time
+```
+{
+  "range": [
+    {"start": string, "end": string}, // format: HH:MM:SS
+    ...
+  ]
+}
+```
+
+## Action
+#### Email
+```
+{
+  "text": string // email address
+}
+```
+
 
 # Microservice
 ## Maintain Registration Information from Application
