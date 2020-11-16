@@ -21,6 +21,8 @@
 - logic-services : It manages the microservices responsible for stream processing. It is automatically registered when the service is running.
 
 # Restful API
+endpoint for user interface
+
 ## Topic
 |Method|Path|
 |---|------|
@@ -58,6 +60,7 @@
 
 #### GET JSON Result
 - if Query{page(int), size(int)} is exist
+  - GET /regist/sink?page=2&size=10
 ```
 {
   "sinks": [
@@ -106,6 +109,7 @@
 
 #### GET JSON Result
 - if Query{page(int), size(int)} is exist
+  - GET /regist/node?page=2&size=10
 ```
 {
   "nodes": [
@@ -124,6 +128,7 @@
 }
 ```
 - else if Query{left(float64), left(float64), left(float64), left(float64)} is exist
+  - GET /regist/node?left=126.342&right=127.639&up=38.768&down=38.148
 ```
 [
   {
@@ -139,6 +144,7 @@
 ]
 ```
 - else
+
 same with Query{left(float64), left(float64), left(float64), left(float64)}
 
 #### POST JSON Argument
@@ -165,6 +171,7 @@ same with Query{left(float64), left(float64), left(float64), left(float64)}
 
 #### GET JSON Result
 - if Query{page(int), size(int)} is exist
+  - GET /regist/sensor?page=2&size=10
 ```
 {
   "sensors": [
