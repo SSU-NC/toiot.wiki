@@ -1,0 +1,126 @@
+## Table of contents
+<!--ts-->
+  - [Device Schema](#Device-Schema)
+  - [Restful API](#Restful-API)
+    - [Topic](#Topic)
+    - [Sink](#Sink)
+    - [Node](#Node)
+    - [Sensor](#Sensor)
+    - [Logic](#Logic)
+    - [Logic Service](#Logic-Service)
+
+<!--te-->
+
+# Device Schema
+## Diagram
+![image](https://user-images.githubusercontent.com/44857109/99213926-41006780-2812-11eb-8aea-146648e8e041.png)
+- topics : Specify the Kafka topic. It refers to a topic used by sinks-nodes-sensors registered in the lower part.
+- sinks : It refers to the board that aggregates sensor data and transmits it to the server among the boards that make up the sensor network.
+- nodes : It refers to the board that generates sensor data among the boards that make up the sensor network.
+- sensors : It manages the measured values ​​for the sensors used.
+- logics : It manages events for data measured by a specific sensor.
+- logic-services : It manages the microservices responsible for stream processing. It is automatically registered when the service is running.
+
+# Restful API
+## Topic
+|Method|Path|
+|---|------|
+|GET|/regist/topic|
+|POST|/regist/topic|
+|DELETE|/regist/topic/:id|
+
+#### GET JSON Result
+```
+{
+  "id": int,
+  "name": string,
+  "partitions": int,
+  "replications": int,
+  "logic-service": {
+    object(logic-service)
+  }
+}
+```
+#### POST JSON Argument
+```
+{
+  "name": string,
+  "partitions": int,
+  "replications": int
+}
+```
+
+## Sink
+|Method|Path|
+|---|------|
+|GET|/regist/sink|
+|POST|/regist/sink|
+|DELETE|/regist/sink/:id|
+
+#### GET JSON Result
+- if Query{page(int), size(int)} is exist
+```
+{
+  "sinks": [
+    {
+      "id": int,
+      "addr": string,
+      "name": string,
+      "topic_id": int,
+      "topic": {
+        object(topic)
+      }
+    }
+  ],
+  "pages": int
+}
+```
+- else
+```
+[
+  {
+    "id": int,
+    "addr": string,
+    "name": string,
+    "topic_id": int,
+    "topic": {
+      object(topic)
+    }
+  }
+]
+```
+#### POST JSON Argument
+```
+{
+  "addr": string,
+  "name": string,
+  "topic_id": int
+}
+```
+
+## Node
+|Method|Path|
+|---|------|
+|GET|/regist/node|
+|POST|/regist/node|
+|DELETE|/regist/node/:id|
+
+## Sensor
+|Method|Path|
+|---|------|
+|GET|/regist/sensor|
+|POST|/regist/sensor|
+|DELETE|/regist/sensor/:id|
+
+## Logic
+|Method|Path|
+|---|------|
+|GET|/regist/logic|
+|POST|/regist/logic|
+|DELETE|/regist/logic/:id|
+
+## Logic Service
+|Method|Path|
+|---|------|
+|GET|/regist/logic-service|
+|DELETE|/regist/logic-service/:id|
