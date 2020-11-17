@@ -7,6 +7,8 @@
 
 # Stream Processing
 ![image](https://user-images.githubusercontent.com/44857109/99221679-5ed6c800-2824-11eb-89c5-1f0a68d92f61.png)
+Kafka Consumer is implemented as a consumerGroup in Shopify/sarama. One stream service consumes a single goroutine, but by running multiple services, the data of a topic can be distributed.
+
 ## Data Enrichment
 #### Consumed from Kafka Schema
 ```
