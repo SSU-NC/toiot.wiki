@@ -230,7 +230,7 @@ same with Query{left(float64), left(float64), left(float64), left(float64)}
       {
         "elem": string,
         "Arg" : {
-          object(argument)
+          object(argument) // Detail is on the logicCore wiki.
         }
       }
     ]
