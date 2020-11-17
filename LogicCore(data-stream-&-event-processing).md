@@ -44,6 +44,18 @@
 ```
 
 # Logic
+A logic consists of a list of elems.
+```
+"elems": [
+  {
+    "elem": string,
+    "Arg" : {
+      object(argument)
+    }
+  }
+]
+```
+Currently supported Elems are "value", "time" and "email".
 ## Filter
 #### Value
 ```
