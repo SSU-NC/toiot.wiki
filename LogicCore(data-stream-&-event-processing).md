@@ -87,6 +87,9 @@ Currently supported Elems are "value", "time" and "email".
 }
 ```
 
+## Build Logic
+Please check 'toiot/logic-core/logicService/core.go', 'toiot/logic-core/logicService/logic'
+
 # Microservice
 ## Maintain Registration Info in Stream Service
 It is inefficient to send a request to the Application service to get metadata of sensor data for **each** consumed in Kafka. Therefore, metadata for sensor data to be consumed must be separately stored in memory(stream service).
