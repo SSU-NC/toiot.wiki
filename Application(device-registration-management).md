@@ -8,6 +8,7 @@
     - [Sensor](#Sensor)
     - [Logic](#Logic)
     - [Logic Service](#Logic-Service)
+  - [Event](#Event)
 
 <!--te-->
 
@@ -273,3 +274,13 @@ same with Query{left(float64), left(float64), left(float64), left(float64)}
   }
 ]
 ```
+
+# Event
+The running stream service should trace changes to the registration db. Therefore, when a specific registration event occurs, the application service transmits change information to LogicCore service.
+- SinkDelete
+- CreateNode
+- DeleteNode
+- DeleteSensor
+- CreateLogic
+- DeleteLogic
+please check 'toiot/application/usecase/eventUsecase', 'toiot/application/domain/model/hook.go'.
